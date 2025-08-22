@@ -13,7 +13,7 @@ build/Release
 
 # Dependency directories
 node_modules/
-vendor/
+#vendor/
 
 # Optional npm cache directory
 .npm
@@ -31,4 +31,4 @@ vendor/
 .env
 
 #ignore build folder for now
-build
+#build
