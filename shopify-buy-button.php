@@ -2,11 +2,10 @@
 /**
  * Plugin Name:       Shopify Buy Button
  * Description:       Shortcodes for using the Shopify Buy Button.
- * Requires at least: 6.1
- * Requires PHP:      7.0
  * Version:           0.1.0
  * Author:            drdogbot7
  * License:           GPL-2.0-or-later
+ * GitHub Plugin URI: drdogbot7/shopify-buy-button
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       shopify-buy-button
  *
