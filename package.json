@@ -1,6 +1,5 @@
 {
   "name": "shopify-buy-button",
-  "version": "0.1.1",
   "description": "Shopify Buy Button Shortcodes.",
   "author": "drdogbot7",
   "license": "GPL-2.0-or-later",
@@ -15,10 +14,10 @@
     "start": "wp-scripts start"
   },
   "devDependencies": {
-    "@wordpress/scripts": "^27.2.0"
+    "@wordpress/scripts": "^30.22.0"
   },
   "dependencies": {
-    "@shopify/buy-button-js": "^2.4.0"
+    "@shopify/buy-button-js": "^3.0.6"
   },
   "files": [
     "build",
