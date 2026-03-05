@@ -13,6 +13,7 @@ jQuery(function () {
     product: {
       contents: {
         options: false,
+        price: false,
       },
       buttonDestination: "modal",
       text: {
